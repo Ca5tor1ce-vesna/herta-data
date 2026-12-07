@@ -1,6 +1,6 @@
 {
  "source": "https://theherta.com/archive",
- "collected_at": "2026-12-06 12:28 UTC+8",
+ "collected_at": "2026-12-07 12:32 UTC+8",
  "selection_rule": "每个阵容组取限定五星最少的一条（同数取常驻更少、再取更早）",
  "targets": [
   {
@@ -8,7 +8,7 @@
    "season": "4.7",
    "stage": "亚婆离",
    "category": "0轮次",
-   "total_runs": 165,
+   "total_runs": 166,
    "records": [
     {
      "group": "银狼LV.999",
@@ -168,7 +168,7 @@
     },
     {
      "group": "火花",
-     "runs_in_group": 13,
+     "runs_in_group": 14,
      "lineup": [
       {
        "name": "火花",
@@ -178,31 +178,31 @@
        "superimposition": 5
       },
       {
-       "name": "爻光",
-       "eidolon": 1,
+       "name": "瓦尔特",
+       "eidolon": 6,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (欢愉)",
+       "eidolon": 6,
        "lightcone_id": 21064,
        "lightcone": "菇菇嘎嘎历险记",
        "superimposition": 5
       },
       {
        "name": "星神★阿哈",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "真珠",
-       "eidolon": 0,
+       "eidolon": 2,
        "lightcone_id": 21064,
        "lightcone": "菇菇嘎嘎历险记",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-11-21 21:40",
+     "ltd": 4,
+     "std": 7,
+     "date": "2026-12-06 09:29",
      "cycle": "0"
     },
     {
@@ -1187,7 +1187,7 @@
    "season": "4.7",
    "stage": "呼雷",
    "category": "0轮次",
-   "total_runs": 334,
+   "total_runs": 337,
    "records": [
     {
      "group": "银狼LV.999",
@@ -1581,7 +1581,7 @@
     },
     {
      "group": "Archer",
-     "runs_in_group": 32,
+     "runs_in_group": 33,
      "lineup": [
       {
        "name": "Archer",
@@ -2088,7 +2088,7 @@
     },
     {
      "group": "飞霄",
-     "runs_in_group": 16,
+     "runs_in_group": 17,
      "lineup": [
       {
        "name": "飞霄",
@@ -2825,6 +2825,45 @@
      "ltd": 16,
      "std": 0,
      "date": "2026-11-03 09:01",
+     "cycle": "0"
+    },
+    {
+     "group": "托帕&账账",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "托帕&账账",
+       "eidolon": 6,
+       "lightcone_id": 23016,
+       "lightcone": "烦恼着，幸福着",
+       "superimposition": 1
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 2,
+       "lightcone_id": 23063,
+       "lightcone": "你将起身歌唱",
+       "superimposition": 1
+      },
+      {
+       "name": "星期日",
+       "eidolon": 1,
+       "lightcone_id": 23034,
+       "lightcone": "回到大地的飞行",
+       "superimposition": 1
+      },
+      {
+       "name": "丹恒•腾荒",
+       "eidolon": 0,
+       "lightcone_id": 23024,
+       "lightcone": "行于流逝的岸",
+       "superimposition": 1
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 17,
+     "std": 0,
+     "date": "2026-12-07 02:30",
      "cycle": "0"
     }
    ]
@@ -3857,7 +3896,7 @@
    "season": "4.7",
    "stage": "可可利亚",
    "category": "满星",
-   "total_runs": 11,
+   "total_runs": 13,
    "records": [
     {
      "group": "昔涟",
@@ -4055,6 +4094,84 @@
      "cycle": "4"
     },
     {
+     "group": "希儿",
+     "runs_in_group": 2,
+     "lineup": [
+      {
+       "name": "希儿",
+       "eidolon": 1,
+       "lightcone_id": 24001,
+       "lightcone": "星海巡航",
+       "superimposition": 5
+      },
+      {
+       "name": "刻律德菈",
+       "eidolon": 1,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 0,
+       "lightcone_id": 21054,
+       "lightcone": "故事的下一页",
+       "superimposition": 3
+      },
+      {
+       "name": "丹恒•腾荒",
+       "eidolon": 0,
+       "lightcone_id": 21053,
+       "lightcone": "愿旅途永远坦然",
+       "superimposition": 1
+      }
+     ],
+     "tag": "满星",
+     "ltd": 6,
+     "std": 0,
+     "date": "2026-12-02 19:33",
+     "cycle": "3"
+    },
+    {
+     "group": "火花",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "火花",
+       "eidolon": 0,
+       "lightcone_id": 23053,
+       "lightcone": "花花世界迷人眼",
+       "superimposition": 1
+      },
+      {
+       "name": "星神★阿哈",
+       "eidolon": 2,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "花火",
+       "eidolon": 0,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 2
+      },
+      {
+       "name": "藿藿",
+       "eidolon": 1,
+       "lightcone_id": 21021,
+       "lightcone": "等价交换",
+       "superimposition": 5
+      }
+     ],
+     "tag": "满星",
+     "ltd": 8,
+     "std": 0,
+     "date": "2026-12-02 09:47",
+     "cycle": "2"
+    },
+    {
      "group": "遐蝶",
      "runs_in_group": 1,
      "lineup": [
@@ -4131,45 +4248,6 @@
      "std": 2,
      "date": "2026-12-01 21:23",
      "cycle": "1"
-    },
-    {
-     "group": "希儿",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "希儿",
-       "eidolon": 6,
-       "lightcone_id": 23001,
-       "lightcone": "于夜色中",
-       "superimposition": 5
-      },
-      {
-       "name": "花火",
-       "eidolon": 2,
-       "lightcone_id": 23021,
-       "lightcone": "游戏尘寰",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟",
-       "eidolon": 2,
-       "lightcone_id": 23019,
-       "lightcone": "镜中故我",
-       "superimposition": 5
-      },
-      {
-       "name": "藿藿",
-       "eidolon": 1,
-       "lightcone_id": 21007,
-       "lightcone": "同一种心情",
-       "superimposition": 5
-      }
-     ],
-     "tag": "满星",
-     "ltd": 26,
-     "std": 0,
-     "date": "2026-12-01 16:51",
-     "cycle": "2"
     }
    ]
   },
@@ -4446,8 +4524,47 @@
    "season": "4.7",
    "stage": "杰帕德",
    "category": "满星",
-   "total_runs": 14,
+   "total_runs": 15,
    "records": [
+    {
+     "group": "黄泉",
+     "runs_in_group": 3,
+     "lineup": [
+      {
+       "name": "黄泉",
+       "eidolon": 0,
+       "lightcone_id": 21044,
+       "lightcone": "无边曼舞",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 0,
+       "lightcone_id": 22000,
+       "lightcone": "新手任务开始前",
+       "superimposition": 5
+      },
+      {
+       "name": "黑塔",
+       "eidolon": 6,
+       "lightcone_id": 21006,
+       "lightcone": "「我」的诞生",
+       "superimposition": 5
+      },
+      {
+       "name": "不死途",
+       "eidolon": 0,
+       "lightcone_id": 24001,
+       "lightcone": "星海巡航",
+       "superimposition": 5
+      }
+     ],
+     "tag": "满星",
+     "ltd": 3,
+     "std": 0,
+     "date": "2026-12-06 17:57",
+     "cycle": "3"
+    },
     {
      "group": "昔涟",
      "runs_in_group": 1,
@@ -4759,45 +4876,6 @@
      "std": 0,
      "date": "2026-11-30 23:24",
      "cycle": "3"
-    },
-    {
-     "group": "黄泉",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "黄泉",
-       "eidolon": 3,
-       "lightcone_id": 23024,
-       "lightcone": "行于流逝的岸",
-       "superimposition": 1
-      },
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 24001,
-       "lightcone": "星海巡航",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      }
-     ],
-     "tag": "满星",
-     "ltd": 8,
-     "std": 0,
-     "date": "2026-12-01 14:25",
-     "cycle": "1"
     },
     {
      "group": "阿格莱雅",
@@ -7542,7 +7620,7 @@
    "season": "4.7",
    "stage": "[K3] 心蕉如火的猴把戏",
    "category": "通关",
-   "total_runs": 146,
+   "total_runs": 149,
    "records": [
     {
      "group": "黄泉",
@@ -7702,7 +7780,7 @@
     },
     {
      "group": "吉尔伽美什",
-     "runs_in_group": 6,
+     "runs_in_group": 7,
      "lineup": [
       {
        "name": "吉尔伽美什",
@@ -8481,8 +8559,47 @@
      "cycle": "0"
     },
     {
+     "group": "那刻夏",
+     "runs_in_group": 4,
+     "lineup": [
+      {
+       "name": "那刻夏",
+       "eidolon": 0,
+       "lightcone_id": 22004,
+       "lightcone": "宇宙大生意",
+       "superimposition": 5
+      },
+      {
+       "name": "昔涟",
+       "eidolon": 2,
+       "lightcone_id": 21050,
+       "lightcone": "胜利只在朝夕间",
+       "superimposition": 5
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 2,
+       "lightcone_id": 21054,
+       "lightcone": "故事的下一页",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (记忆)",
+       "eidolon": 6,
+       "lightcone_id": 22006,
+       "lightcone": "飞向粉色的明天",
+       "superimposition": 5
+      }
+     ],
+     "tag": "通关",
+     "ltd": 7,
+     "std": 0,
+     "date": "2026-12-03 18:04",
+     "cycle": "0"
+    },
+    {
      "group": "远坂凛",
-     "runs_in_group": 3,
+     "runs_in_group": 4,
      "lineup": [
       {
        "name": "远坂凛",
@@ -8517,45 +8634,6 @@
      "ltd": 7,
      "std": 1,
      "date": "2026-11-21 22:45",
-     "cycle": "0"
-    },
-    {
-     "group": "那刻夏",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "那刻夏",
-       "eidolon": 2,
-       "lightcone_id": 22004,
-       "lightcone": "宇宙大生意",
-       "superimposition": 5
-      },
-      {
-       "name": "刻律德菈",
-       "eidolon": 1,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 21050,
-       "lightcone": "胜利只在朝夕间",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "通关",
-     "ltd": 8,
-     "std": 0,
-     "date": "2026-11-16 17:52",
      "cycle": "0"
     },
     {
@@ -8721,7 +8799,7 @@
    "season": "4.7",
    "stage": "归寂",
    "category": "0轮次",
-   "total_runs": 369,
+   "total_runs": 371,
    "records": [
     {
      "group": "银狼LV.999",
@@ -8881,7 +8959,7 @@
     },
     {
      "group": "姬子•启行",
-     "runs_in_group": 24,
+     "runs_in_group": 25,
      "lineup": [
       {
        "name": "姬子•启行",
@@ -9037,7 +9115,7 @@
     },
     {
      "group": "不死途",
-     "runs_in_group": 7,
+     "runs_in_group": 8,
      "lineup": [
       {
        "name": "不死途",
@@ -10767,7 +10845,7 @@
    "season": "4.7",
    "stage": "归寂 (绝望)",
    "category": "通关",
-   "total_runs": 65,
+   "total_runs": 66,
    "records": [
     {
      "group": "银狼LV.999",
@@ -11161,7 +11239,7 @@
     },
     {
      "group": "白厄",
-     "runs_in_group": 7,
+     "runs_in_group": 8,
      "lineup": [
       {
        "name": "白厄",
