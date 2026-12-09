@@ -1,6 +1,6 @@
 {
  "source": "https://theherta.com/archive",
- "collected_at": "2026-12-08 12:32 UTC+8",
+ "collected_at": "2026-12-09 12:35 UTC+8",
  "selection_rule": "每个阵容组取限定五星最少的一条（同数取常驻更少、再取更早）",
  "targets": [
   {
@@ -1187,7 +1187,7 @@
    "season": "4.7",
    "stage": "呼雷",
    "category": "0轮次",
-   "total_runs": 339,
+   "total_runs": 341,
    "records": [
     {
      "group": "银狼LV.999",
@@ -1425,7 +1425,7 @@
     },
     {
      "group": "不死途",
-     "runs_in_group": 17,
+     "runs_in_group": 18,
      "lineup": [
       {
        "name": "不死途",
@@ -2360,6 +2360,45 @@
      "cycle": "0"
     },
     {
+     "group": "灵砂",
+     "runs_in_group": 2,
+     "lineup": [
+      {
+       "name": "灵砂",
+       "eidolon": 1,
+       "lightcone_id": 21035,
+       "lightcone": "何物为真",
+       "superimposition": 5
+      },
+      {
+       "name": "大丽花",
+       "eidolon": 2,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
+       "superimposition": 4
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 0,
+       "lightcone_id": 21061,
+       "lightcone": "假日浴场大冒险",
+       "superimposition": 1
+      },
+      {
+       "name": "开拓者 (同谐)",
+       "eidolon": 6,
+       "lightcone_id": 21056,
+       "lightcone": "追逐风的时候",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 6,
+     "std": 0,
+     "date": "2026-12-06 23:47",
+     "cycle": "0"
+    },
+    {
      "group": "千冶•刃",
      "runs_in_group": 4,
      "lineup": [
@@ -2591,45 +2630,6 @@
      "ltd": 9,
      "std": 0,
      "date": "2026-11-11 23:20",
-     "cycle": "0"
-    },
-    {
-     "group": "灵砂",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "灵砂",
-       "eidolon": 1,
-       "lightcone_id": 23032,
-       "lightcone": "唯有香如故",
-       "superimposition": 1
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 1
-      },
-      {
-       "name": "忘归人",
-       "eidolon": 1,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-11-22 01:19",
      "cycle": "0"
     },
     {
@@ -7620,7 +7620,7 @@
    "season": "4.7",
    "stage": "[K3] 心蕉如火的猴把戏",
    "category": "通关",
-   "total_runs": 149,
+   "total_runs": 150,
    "records": [
     {
      "group": "黄泉",
@@ -8092,7 +8092,7 @@
     },
     {
      "group": "长夜月",
-     "runs_in_group": 8,
+     "runs_in_group": 9,
      "lineup": [
       {
        "name": "长夜月",
@@ -8799,7 +8799,7 @@
    "season": "4.7",
    "stage": "归寂",
    "category": "0轮次",
-   "total_runs": 373,
+   "total_runs": 376,
    "records": [
     {
      "group": "银狼LV.999",
@@ -8880,8 +8880,47 @@
      "av": 0
     },
     {
+     "group": "姬子•启行",
+     "runs_in_group": 26,
+     "lineup": [
+      {
+       "name": "姬子•启行",
+       "eidolon": 2,
+       "lightcone_id": 23060,
+       "lightcone": "当一颗星照亮夜空",
+       "superimposition": 1
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 0,
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      },
+      {
+       "name": "瓦尔特",
+       "eidolon": 4,
+       "lightcone_id": 22000,
+       "lightcone": "新手任务开始前",
+       "superimposition": 5
+      },
+      {
+       "name": "加拉赫",
+       "eidolon": 6,
+       "lightcone_id": 21021,
+       "lightcone": "等价交换",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 5,
+     "std": 5,
+     "date": "2026-12-08 17:23",
+     "av": 0
+    },
+    {
      "group": "火花",
-     "runs_in_group": 20,
+     "runs_in_group": 21,
      "lineup": [
       {
        "name": "火花",
@@ -8955,45 +8994,6 @@
      "ltd": 6,
      "std": 0,
      "date": "2026-11-27 19:54",
-     "av": 0
-    },
-    {
-     "group": "姬子•启行",
-     "runs_in_group": 25,
-     "lineup": [
-      {
-       "name": "姬子•启行",
-       "eidolon": 2,
-       "lightcone_id": 23060,
-       "lightcone": "当一颗星照亮夜空",
-       "superimposition": 1
-      },
-      {
-       "name": "丹恒•腾荒",
-       "eidolon": 0,
-       "lightcone_id": 21053,
-       "lightcone": "愿旅途永远坦然",
-       "superimposition": 1
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 2,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 3,
-     "date": "2026-11-20 12:58",
      "av": 0
     },
     {
@@ -9621,6 +9621,45 @@
      "av": 0
     },
     {
+     "group": "刻律德菈",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "刻律德菈",
+       "eidolon": 6,
+       "lightcone_id": 23048,
+       "lightcone": "金血铭刻的时代",
+       "superimposition": 1
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 2,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
+       "superimposition": 5
+      },
+      {
+       "name": "不死途",
+       "eidolon": 0,
+       "lightcone_id": 23056,
+       "lightcone": "一场谎言的终幕",
+       "superimposition": 1
+      },
+      {
+       "name": "藿藿",
+       "eidolon": 0,
+       "lightcone_id": 21055,
+       "lightcone": "直到明天的明天",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 14,
+     "std": 0,
+     "date": "2026-12-07 01:41",
+     "av": 0
+    },
+    {
      "group": "Archer",
      "runs_in_group": 4,
      "lineup": [
@@ -10056,7 +10095,7 @@
    "season": "4.7",
    "stage": "归寂 (绝望)",
    "category": "0轮次",
-   "total_runs": 261,
+   "total_runs": 262,
    "records": [
     {
      "group": "银狼LV.999",
@@ -10255,7 +10294,7 @@
     },
     {
      "group": "姬子•启行",
-     "runs_in_group": 7,
+     "runs_in_group": 8,
      "lineup": [
       {
        "name": "姬子•启行",
