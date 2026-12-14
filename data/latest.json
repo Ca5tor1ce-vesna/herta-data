@@ -1,1197 +1,18 @@
 {
  "source": "https://theherta.com/archive",
- "collected_at": "2026-12-13 13:15 UTC+8",
+ "collected_at": "2026-12-14 14:13 UTC+8",
  "selection_rule": "每个阵容组取限定五星最少的一条（同数取常驻更少、再取更早）",
  "targets": [
   {
    "mode": "混沌回忆",
-   "season": "4.7",
-   "stage": "亚婆离",
+   "season": "4.8",
+   "stage": "尼卡多利",
    "category": "0轮次",
-   "total_runs": 172,
+   "total_runs": 15,
    "records": [
     {
-     "group": "银狼LV.999",
-     "runs_in_group": 33,
-     "lineup": [
-      {
-       "name": "银狼LV.999",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 2,
-     "std": 5,
-     "date": "2026-11-27 08:53",
-     "cycle": "0"
-    },
-    {
-     "group": "星神★阿哈",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "星神★阿哈",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 4
-      },
-      {
-       "name": "爻光",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "真珠",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 21066,
-       "lightcone": "放个短假",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 0,
-     "date": "2026-11-26 18:48",
-     "cycle": "0"
-    },
-    {
-     "group": "绯英",
-     "runs_in_group": 18,
-     "lineup": [
-      {
-       "name": "绯英",
-       "eidolon": 1,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 5,
-     "date": "2026-12-05 01:08",
-     "cycle": "0"
-    },
-    {
-     "group": "砂金•戏浪",
-     "runs_in_group": 22,
-     "lineup": [
-      {
-       "name": "砂金•戏浪",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 3
-      },
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 23003,
-       "lightcone": "但战斗还未结束",
-       "superimposition": 1
-      },
-      {
-       "name": "星神★阿哈",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 3
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 6,
-     "date": "2026-11-23 18:56",
-     "cycle": "0"
-    },
-    {
-     "group": "火花",
-     "runs_in_group": 16,
-     "lineup": [
-      {
-       "name": "火花",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "星神★阿哈",
-       "eidolon": 2,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 6,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 7,
-     "date": "2026-12-06 09:29",
-     "cycle": "0"
-    },
-    {
-     "group": "黄泉",
-     "runs_in_group": 10,
-     "lineup": [
-      {
-       "name": "黄泉",
-       "eidolon": 0,
-       "lightcone_id": 21044,
-       "lightcone": "无边曼舞",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      },
-      {
-       "name": "赛飞儿",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-12-03 17:54",
-     "cycle": "0"
-    },
-    {
      "group": "姬子•启行",
-     "runs_in_group": 8,
-     "lineup": [
-      {
-       "name": "姬子•启行",
-       "eidolon": 1,
-       "lightcone_id": 21020,
-       "lightcone": "天才们的休憩",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "赛飞儿",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 6,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 5,
-     "std": 7,
-     "date": "2026-11-05 17:04",
-     "cycle": "0"
-    },
-    {
-     "group": "开拓者",
      "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 4
-      },
-      {
-       "name": "真珠",
-       "eidolon": 2,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
-       "eidolon": 1,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "星神★阿哈",
-       "eidolon": 0,
-       "lightcone_id": 24006,
-       "lightcone": "欢愉满溢祝福",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-12 05:32",
-     "cycle": "0"
-    },
-    {
-     "group": "丹恒•饮月",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "丹恒•饮月",
-       "eidolon": 2,
-       "lightcone_id": 23002,
-       "lightcone": "无可取代的东西",
-       "superimposition": 4
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "布洛妮娅",
-       "eidolon": 6,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 2
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 16,
-     "date": "2026-12-03 09:00",
-     "cycle": "0"
-    },
-    {
-     "group": "不死途",
-     "runs_in_group": 6,
-     "lineup": [
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 24001,
-       "lightcone": "星海巡航",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 2
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "加拉赫",
-       "eidolon": 6,
-       "lightcone_id": 21021,
-       "lightcone": "等价交换",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
-     "std": 0,
-     "date": "2026-11-05 00:21",
-     "cycle": "0"
-    },
-    {
-     "group": "长夜月",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "长夜月",
-       "eidolon": 2,
-       "lightcone_id": 23049,
-       "lightcone": "致长夜的星光",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
-     "std": 5,
-     "date": "2026-12-04 17:00",
-     "cycle": "0"
-    },
-    {
-     "group": "Archer",
-     "runs_in_group": 12,
-     "lineup": [
-      {
-       "name": "Archer",
-       "eidolon": 1,
-       "lightcone_id": 23056,
-       "lightcone": "一场谎言的终幕",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "远坂凛",
-       "eidolon": 0,
-       "lightcone_id": 23000,
-       "lightcone": "银河铁道之夜",
-       "superimposition": 1
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
-     "std": 6,
-     "date": "2026-11-04 18:01",
-     "cycle": "0"
-    },
-    {
-     "group": "大黑塔",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "大黑塔",
-       "eidolon": 2,
-       "lightcone_id": 23000,
-       "lightcone": "银河铁道之夜",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "姬子•启行",
-       "eidolon": 0,
-       "lightcone_id": 24004,
-       "lightcone": "不息的演算",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
-     "std": 10,
-     "date": "2026-11-06 20:40",
-     "cycle": "0"
-    },
-    {
-     "group": "遐蝶",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "遐蝶",
-       "eidolon": 2,
-       "lightcone_id": 21052,
-       "lightcone": "多流汗，少流泪",
-       "superimposition": 5
-      },
-      {
-       "name": "风堇",
-       "eidolon": 2,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-11-02 07:54",
-     "cycle": "0"
-    },
-    {
-     "group": "流萤",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "流萤",
-       "eidolon": 2,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-11-11 14:32",
-     "cycle": "0"
-    },
-    {
-     "group": "白厄",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "白厄",
-       "eidolon": 2,
-       "lightcone_id": 23044,
-       "lightcone": "黎明恰如此燃烧",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "刻律德菈",
-       "eidolon": 1,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "布洛妮娅",
-       "eidolon": 3,
-       "lightcone_id": 23003,
-       "lightcone": "但战斗还未结束",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 9,
-     "date": "2026-11-06 19:41",
-     "cycle": "0"
-    },
-    {
-     "group": "飞霄",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "飞霄",
-       "eidolon": 2,
-       "lightcone_id": 21062,
-       "lightcone": "于那终点再见",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 21010,
-       "lightcone": "论剑",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 10,
-     "std": 0,
-     "date": "2026-11-06 07:55",
-     "cycle": "0"
-    },
-    {
-     "group": "昔涟",
-     "runs_in_group": 6,
-     "lineup": [
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 23052,
-       "lightcone": "爱如此刻永恒",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "长夜月",
-       "eidolon": 1,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 3
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 10,
-     "std": 0,
-     "date": "2026-11-08 16:44",
-     "cycle": "0"
-    },
-    {
-     "group": "DoT",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "黑天鹅",
-       "eidolon": 1,
-       "lightcone_id": 23029,
-       "lightcone": "那无数个春天",
-       "superimposition": 1
-      },
-      {
-       "name": "海瑟音",
-       "eidolon": 1,
-       "lightcone_id": 23047,
-       "lightcone": "海洋为何而歌",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "卡芙卡",
-       "eidolon": 0,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 10,
-     "std": 0,
-     "date": "2026-11-20 00:13",
-     "cycle": "0"
-    },
-    {
-     "group": "Saber",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "Saber",
-       "eidolon": 6,
-       "lightcone_id": 23045,
-       "lightcone": "没有回报的加冕",
-       "superimposition": 1
-      },
-      {
-       "name": "吉尔伽美什",
-       "eidolon": 1,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "藿藿",
-       "eidolon": 0,
-       "lightcone_id": 21007,
-       "lightcone": "同一种心情",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 12,
-     "std": 0,
-     "date": "2026-11-05 04:57",
-     "cycle": "0"
-    },
-    {
-     "group": "吉尔伽美什",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "吉尔伽美什",
-       "eidolon": 2,
-       "lightcone_id": 23062,
-       "lightcone": "所见即我",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "缇宝",
-       "eidolon": 1,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 23059,
-       "lightcone": "灼尽炼狱的新骸",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 12,
-     "std": 0,
-     "date": "2026-11-08 08:17",
-     "cycle": "0"
-    },
-    {
-     "group": "那刻夏",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "那刻夏",
-       "eidolon": 2,
-       "lightcone_id": 22004,
-       "lightcone": "宇宙大生意",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 23052,
-       "lightcone": "爱如此刻永恒",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "刻律德菈",
-       "eidolon": 1,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 12,
-     "std": 0,
-     "date": "2026-12-09 11:32",
-     "cycle": "0"
-    },
-    {
-     "group": "希儿",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "希儿",
-       "eidolon": 6,
-       "lightcone_id": 24001,
-       "lightcone": "星海巡航",
-       "superimposition": 5
-      },
-      {
-       "name": "花火",
-       "eidolon": 2,
-       "lightcone_id": 21011,
-       "lightcone": "与行星相会",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "娜塔莎",
-       "eidolon": 6,
-       "lightcone_id": 21055,
-       "lightcone": "直到明天的明天",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 14,
-     "std": 0,
-     "date": "2026-11-03 16:23",
-     "cycle": "0"
-    },
-    {
-     "group": "万敌",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "万敌",
-       "eidolon": 4,
-       "lightcone_id": 23039,
-       "lightcone": "血火啊，燃烧前路",
-       "superimposition": 1
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 23052,
-       "lightcone": "爱如此刻永恒",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "缇宝",
-       "eidolon": 1,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 16,
-     "std": 0,
-     "date": "2026-11-04 01:41",
-     "cycle": "0"
-    },
-    {
-     "group": "千冶•刃",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "千冶•刃",
-       "eidolon": 6,
-       "lightcone_id": 23059,
-       "lightcone": "灼尽炼狱的新骸",
-       "superimposition": 1
-      },
-      {
-       "name": "缇宝",
-       "eidolon": 2,
-       "lightcone_id": 23038,
-       "lightcone": "如果时间是一朵花",
-       "superimposition": 1
-      },
-      {
-       "name": "藿藿",
-       "eidolon": 1,
-       "lightcone_id": 21055,
-       "lightcone": "直到明天的明天",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 17,
-     "std": 0,
-     "date": "2026-11-05 00:58",
-     "cycle": "0"
-    },
-    {
-     "group": "缇宝",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "缇宝",
-       "eidolon": 6,
-       "lightcone_id": 23038,
-       "lightcone": "如果时间是一朵花",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 2
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "加拉赫",
-       "eidolon": 6,
-       "lightcone_id": 20008,
-       "lightcone": "嘉果",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 17,
-     "std": 0,
-     "date": "2026-11-07 06:38",
-     "cycle": "0"
-    },
-    {
-     "group": "阿格莱雅",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "阿格莱雅",
-       "eidolon": 6,
-       "lightcone_id": 23036,
-       "lightcone": "将光阴织成黄金",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 23052,
-       "lightcone": "爱如此刻永恒",
-       "superimposition": 1
-      },
-      {
-       "name": "丹恒•腾荒",
-       "eidolon": 2,
-       "lightcone_id": 23011,
-       "lightcone": "她已闭上双眼",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 20,
-     "std": 0,
-     "date": "2026-11-05 17:18",
-     "cycle": "0"
-    },
-    {
-     "group": "灵砂",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "灵砂",
-       "eidolon": 1,
-       "lightcone_id": 21035,
-       "lightcone": "何物为真",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 6,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 1
-      },
-      {
-       "name": "忘归人",
-       "eidolon": 6,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23042,
-       "lightcone": "愿虹光永驻天空",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 21,
-     "std": 0,
-     "date": "2026-11-06 13:56",
-     "cycle": "0"
-    },
-    {
-     "group": "波提欧",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "波提欧",
-       "eidolon": 6,
-       "lightcone_id": 21047,
-       "lightcone": "黑夜如影随行",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 6,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 6,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 26,
-     "std": 0,
-     "date": "2026-11-04 08:00",
-     "cycle": "0"
-    }
-   ]
-  },
-  {
-   "mode": "混沌回忆",
-   "season": "4.7",
-   "stage": "呼雷",
-   "category": "0轮次",
-   "total_runs": 353,
-   "records": [
-    {
-     "group": "银狼LV.999",
-     "runs_in_group": 18,
-     "lineup": [
-      {
-       "name": "银狼LV.999",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 3
-      },
-      {
-       "name": "艾丝妲",
-       "eidolon": 6,
-       "lightcone_id": 21046,
-       "lightcone": "芳华待灼",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 24006,
-       "lightcone": "欢愉满溢祝福",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 1,
-     "std": 5,
-     "date": "2026-11-22 14:21",
-     "cycle": "0"
-    },
-    {
-     "group": "姬子•启行",
-     "runs_in_group": 18,
      "lineup": [
       {
        "name": "姬子•启行",
@@ -1202,16 +23,9 @@
       },
       {
        "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
+       "eidolon": 1,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       },
       {
@@ -1220,112 +34,80 @@
        "lightcone_id": 21018,
        "lightcone": "舞！舞！舞！",
        "superimposition": 5
+      },
+      {
+       "name": "开拓者 (记忆)",
+       "eidolon": 6,
+       "lightcone_id": 22006,
+       "lightcone": "飞向粉色的明天",
+       "superimposition": 5
       }
      ],
      "tag": "0轮次",
      "ltd": 1,
-     "std": 5,
-     "date": "2026-11-29 03:15",
+     "std": 2,
+     "date": "2026-12-14 06:40",
      "cycle": "0"
     },
     {
-     "group": "砂金•戏浪",
-     "runs_in_group": 11,
+     "group": "黄泉",
+     "runs_in_group": 5,
      "lineup": [
       {
-       "name": "砂金•戏浪",
+       "name": "黄泉",
        "eidolon": 0,
-       "lightcone_id": 21066,
-       "lightcone": "放个短假",
+       "lightcone_id": 21044,
+       "lightcone": "无边曼舞",
        "superimposition": 5
       },
       {
-       "name": "爻光",
+       "name": "千冶•刃",
        "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
+       "lightcone_id": 22000,
+       "lightcone": "新手任务开始前",
+       "superimposition": 5
+      },
+      {
+       "name": "佩拉",
+       "eidolon": 6,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       },
       {
        "name": "开拓者 (记忆)",
        "eidolon": 6,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "佩拉",
-       "eidolon": 6,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
+       "lightcone_id": 22006,
+       "lightcone": "飞向粉色的明天",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
      "ltd": 2,
      "std": 0,
-     "date": "2026-11-02 09:44",
-     "cycle": "0"
-    },
-    {
-     "group": "绯英",
-     "runs_in_group": 13,
-     "lineup": [
-      {
-       "name": "绯英",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 24006,
-       "lightcone": "欢愉满溢祝福",
-       "superimposition": 5
-      },
-      {
-       "name": "佩拉",
-       "eidolon": 6,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 2,
-     "std": 0,
-     "date": "2026-11-03 14:06",
+     "date": "2026-12-14 04:50",
      "cycle": "0"
     },
     {
      "group": "开拓者",
-     "runs_in_group": 9,
+     "runs_in_group": 1,
      "lineup": [
       {
        "name": "开拓者 (欢愉)",
        "eidolon": 6,
-       "lightcone_id": 21066,
-       "lightcone": "放个短假",
-       "superimposition": 2
-      },
-      {
-       "name": "爻光",
-       "eidolon": 0,
        "lightcone_id": 21064,
        "lightcone": "菇菇嘎嘎历险记",
        "superimposition": 5
       },
       {
        "name": "星神★阿哈",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "爻光",
        "eidolon": 0,
        "lightcone_id": 21064,
        "lightcone": "菇菇嘎嘎历险记",
@@ -1342,18 +124,18 @@
      "tag": "0轮次",
      "ltd": 2,
      "std": 0,
-     "date": "2026-11-11 15:30",
+     "date": "2026-12-14 05:17",
      "cycle": "0"
     },
     {
-     "group": "黄泉",
-     "runs_in_group": 29,
+     "group": "不死途",
+     "runs_in_group": 1,
      "lineup": [
       {
-       "name": "黄泉",
+       "name": "不死途",
        "eidolon": 0,
-       "lightcone_id": 21044,
-       "lightcone": "无边曼舞",
+       "lightcone_id": 24001,
+       "lightcone": "星海巡航",
        "superimposition": 5
       },
       {
@@ -1369,38 +151,6 @@
        "lightcone_id": 22006,
        "lightcone": "飞向粉色的明天",
        "superimposition": 5
-      },
-      {
-       "name": "佩拉",
-       "eidolon": 6,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 3
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 2,
-     "std": 0,
-     "date": "2026-11-14 15:02",
-     "cycle": "0"
-    },
-    {
-     "group": "不死途",
-     "runs_in_group": 18,
-     "lineup": [
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 21003,
-       "lightcone": "唯有沉默",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 4
       },
       {
        "name": "停云",
@@ -1408,147 +158,69 @@
        "lightcone_id": 21018,
        "lightcone": "舞！舞！舞！",
        "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
       }
      ],
      "tag": "0轮次",
      "ltd": 2,
      "std": 0,
-     "date": "2026-11-23 18:41",
+     "date": "2026-12-14 12:30",
      "cycle": "0"
     },
     {
-     "group": "火花",
-     "runs_in_group": 13,
+     "group": "砂金•戏浪",
+     "runs_in_group": 1,
      "lineup": [
       {
-       "name": "火花",
-       "eidolon": 0,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
+       "name": "砂金•戏浪",
        "eidolon": 0,
        "lightcone_id": 21064,
        "lightcone": "菇菇嘎嘎历险记",
        "superimposition": 5
       },
       {
-       "name": "佩拉",
-       "eidolon": 6,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 24006,
-       "lightcone": "欢愉满溢祝福",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 2,
-     "std": 0,
-     "date": "2026-11-25 12:08",
-     "cycle": "0"
-    },
-    {
-     "group": "吉尔伽美什",
-     "runs_in_group": 6,
-     "lineup": [
-      {
-       "name": "吉尔伽美什",
+       "name": "不死途",
        "eidolon": 0,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
+       "lightcone_id": 21010,
+       "lightcone": "论剑",
        "superimposition": 5
       },
       {
        "name": "瓦尔特",
        "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 4
+       "lightcone_id": 22000,
+       "lightcone": "新手任务开始前",
+       "superimposition": 5
       },
       {
        "name": "开拓者 (记忆)",
        "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
      "ltd": 2,
      "std": 5,
-     "date": "2026-11-20 04:09",
-     "cycle": "0"
-    },
-    {
-     "group": "那刻夏",
-     "runs_in_group": 6,
-     "lineup": [
-      {
-       "name": "那刻夏",
-       "eidolon": 0,
-       "lightcone_id": 22004,
-       "lightcone": "宇宙大生意",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 0,
-       "lightcone_id": 21050,
-       "lightcone": "胜利只在朝夕间",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 0,
-     "date": "2026-11-04 02:12",
+     "date": "2026-12-14 08:15",
      "cycle": "0"
     },
     {
      "group": "Archer",
-     "runs_in_group": 35,
+     "runs_in_group": 1,
      "lineup": [
       {
        "name": "Archer",
        "eidolon": 0,
-       "lightcone_id": 24001,
-       "lightcone": "星海巡航",
+       "lightcone_id": 21010,
+       "lightcone": "论剑",
+       "superimposition": 5
+      },
+      {
+       "name": "远坂凛",
+       "eidolon": 0,
+       "lightcone_id": 21006,
+       "lightcone": "「我」的诞生",
        "superimposition": 5
       },
       {
@@ -1559,13 +231,6 @@
        "superimposition": 5
       },
       {
-       "name": "远坂凛",
-       "eidolon": 0,
-       "lightcone_id": 21045,
-       "lightcone": "谐乐静默之后",
-       "superimposition": 5
-      },
-      {
        "name": "开拓者 (记忆)",
        "eidolon": 6,
        "lightcone_id": 22006,
@@ -1576,12 +241,12 @@
      "tag": "0轮次",
      "ltd": 3,
      "std": 0,
-     "date": "2026-11-04 02:37",
+     "date": "2026-12-14 05:54",
      "cycle": "0"
     },
     {
      "group": "希儿",
-     "runs_in_group": 6,
+     "runs_in_group": 1,
      "lineup": [
       {
        "name": "希儿",
@@ -1591,45 +256,6 @@
        "superimposition": 5
       },
       {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 0,
-     "date": "2026-11-07 21:07",
-     "cycle": "0"
-    },
-    {
-     "group": "景元",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "景元",
-       "eidolon": 0,
-       "lightcone_id": 21020,
-       "lightcone": "天才们的休憩",
-       "superimposition": 5
-      },
-      {
        "name": "知更鸟•晴歌",
        "eidolon": 0,
        "lightcone_id": 21054,
@@ -1654,367 +280,16 @@
      "tag": "0轮次",
      "ltd": 3,
      "std": 0,
-     "date": "2026-11-18 21:02",
-     "cycle": "0"
-    },
-    {
-     "group": "Saber",
-     "runs_in_group": 14,
-     "lineup": [
-      {
-       "name": "Saber",
-       "eidolon": 0,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "吉尔伽美什",
-       "eidolon": 0,
-       "lightcone_id": 21058,
-       "lightcone": "一行往日的血",
-       "superimposition": 2
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 0,
-     "date": "2026-11-22 17:12",
-     "cycle": "0"
-    },
-    {
-     "group": "丹恒•饮月",
-     "runs_in_group": 8,
-     "lineup": [
-      {
-       "name": "丹恒•饮月",
-       "eidolon": 0,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "花火",
-       "eidolon": 0,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 5,
-     "date": "2026-12-03 19:15",
-     "cycle": "0"
-    },
-    {
-     "group": "瓦尔特",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "瓦尔特",
-       "eidolon": 6,
-       "lightcone_id": 21001,
-       "lightcone": "晚安与睡颜",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "花火",
-       "eidolon": 0,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 7,
-     "date": "2026-11-06 14:11",
-     "cycle": "0"
-    },
-    {
-     "group": "昔涟",
-     "runs_in_group": 7,
-     "lineup": [
-      {
-       "name": "昔涟",
-       "eidolon": 0,
-       "lightcone_id": 21052,
-       "lightcone": "多流汗，少流泪",
-       "superimposition": 5
-      },
-      {
-       "name": "长夜月",
-       "eidolon": 0,
-       "lightcone_id": 21057,
-       "lightcone": "花儿不会忘记",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 0,
-     "date": "2026-11-02 21:20",
-     "cycle": "0"
-    },
-    {
-     "group": "白厄",
-     "runs_in_group": 13,
-     "lineup": [
-      {
-       "name": "白厄",
-       "eidolon": 2,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "停云",
-       "eidolon": 6,
-       "lightcone_id": 21032,
-       "lightcone": "镂月裁云之意",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 0,
-     "date": "2026-11-04 17:04",
-     "cycle": "0"
-    },
-    {
-     "group": "云璃",
-     "runs_in_group": 7,
-     "lineup": [
-      {
-       "name": "云璃",
-       "eidolon": 1,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 0,
-     "date": "2026-11-12 11:10",
-     "cycle": "0"
-    },
-    {
-     "group": "远坂凛",
-     "runs_in_group": 7,
-     "lineup": [
-      {
-       "name": "远坂凛",
-       "eidolon": 0,
-       "lightcone_id": 23061,
-       "lightcone": "星火悄然闪耀",
-       "superimposition": 1
-      },
-      {
-       "name": "刻律德菈",
-       "eidolon": 0,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "花火",
-       "eidolon": 0,
-       "lightcone_id": 21011,
-       "lightcone": "与行星相会",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 0,
-     "date": "2026-11-20 21:44",
-     "cycle": "0"
-    },
-    {
-     "group": "长夜月",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "长夜月",
-       "eidolon": 2,
-       "lightcone_id": 21057,
-       "lightcone": "花儿不会忘记",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "佩拉",
-       "eidolon": 6,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 0,
-     "date": "2026-11-21 18:28",
-     "cycle": "0"
-    },
-    {
-     "group": "流萤",
-     "runs_in_group": 20,
-     "lineup": [
-      {
-       "name": "流萤",
-       "eidolon": 2,
-       "lightcone_id": 24000,
-       "lightcone": "记一位星神的陨落",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 5,
-     "date": "2026-11-02 19:25",
+     "date": "2026-12-14 06:30",
      "cycle": "0"
     },
     {
      "group": "大黑塔",
-     "runs_in_group": 8,
+     "runs_in_group": 1,
      "lineup": [
       {
        "name": "大黑塔",
-       "eidolon": 2,
+       "eidolon": 0,
        "lightcone_id": 21034,
        "lightcone": "今日亦是和平的一日",
        "superimposition": 5
@@ -2027,107 +302,29 @@
        "superimposition": 5
       },
       {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 1
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 5,
-     "date": "2026-11-21 18:32",
-     "cycle": "0"
-    },
-    {
-     "group": "飞霄",
-     "runs_in_group": 18,
-     "lineup": [
-      {
-       "name": "飞霄",
-       "eidolon": 0,
-       "lightcone_id": 21010,
-       "lightcone": "论剑",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 1,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      },
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 21003,
-       "lightcone": "唯有沉默",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 5,
-     "date": "2026-12-06 00:21",
-     "cycle": "0"
-    },
-    {
-     "group": "阿格莱雅",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "阿格莱雅",
-       "eidolon": 1,
-       "lightcone_id": 21052,
-       "lightcone": "多流汗，少流泪",
-       "superimposition": 5
-      },
-      {
        "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 20021,
-       "lightcone": "焚影",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
        "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
+       "lightcone_id": 23063,
+       "lightcone": "你将起身歌唱",
+       "superimposition": 1
       },
       {
-       "name": "开拓者 (记忆)",
+       "name": "瓦尔特",
        "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-11-10 12:47",
+     "ltd": 4,
+     "std": 7,
+     "date": "2026-12-14 06:01",
      "cycle": "0"
     },
     {
      "group": "DoT",
-     "runs_in_group": 13,
+     "runs_in_group": 1,
      "lineup": [
       {
        "name": "海瑟音",
@@ -2153,65 +350,26 @@
       {
        "name": "千冶•刃",
        "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
+       "lightcone_id": 21001,
+       "lightcone": "晚安与睡颜",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
      "ltd": 5,
      "std": 0,
-     "date": "2026-11-17 23:53",
+     "date": "2026-12-14 04:31",
      "cycle": "0"
     },
     {
-     "group": "遐蝶",
-     "runs_in_group": 7,
+     "group": "白厄",
+     "runs_in_group": 1,
      "lineup": [
       {
-       "name": "遐蝶",
+       "name": "白厄",
        "eidolon": 2,
-       "lightcone_id": 21057,
-       "lightcone": "花儿不会忘记",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "风堇",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-11-21 18:15",
-     "cycle": "0"
-    },
-    {
-     "group": "真理医生",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "真理医生",
-       "eidolon": 0,
-       "lightcone_id": 21062,
-       "lightcone": "于那终点再见",
+       "lightcone_id": 24000,
+       "lightcone": "记一位星神的陨落",
        "superimposition": 5
       },
       {
@@ -2222,166 +380,10 @@
        "superimposition": 5
       },
       {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-11-29 12:25",
-     "cycle": "0"
-    },
-    {
-     "group": "波提欧",
-     "runs_in_group": 11,
-     "lineup": [
-      {
-       "name": "波提欧",
-       "eidolon": 0,
-       "lightcone_id": 21047,
-       "lightcone": "黑夜如影随行",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-06 08:25",
-     "cycle": "0"
-    },
-    {
-     "group": "三月七",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "三月七 (巡猎)",
-       "eidolon": 6,
-       "lightcone_id": 21047,
-       "lightcone": "黑夜如影随行",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 1,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-22 14:36",
-     "cycle": "0"
-    },
-    {
-     "group": "灵砂",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "灵砂",
-       "eidolon": 1,
-       "lightcone_id": 21035,
-       "lightcone": "何物为真",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 4
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 1
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-12-06 23:47",
-     "cycle": "0"
-    },
-    {
-     "group": "千冶•刃",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "瓦尔特",
-       "eidolon": 4,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
+       "name": "布洛妮娅",
+       "eidolon": 3,
+       "lightcone_id": 23003,
+       "lightcone": "但战斗还未结束",
        "superimposition": 5
       },
       {
@@ -2394,412 +396,265 @@
      ],
      "tag": "0轮次",
      "ltd": 6,
-     "std": 5,
-     "date": "2026-11-08 15:15",
-     "cycle": "0"
-    },
-    {
-     "group": "赛飞儿",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "赛飞儿",
-       "eidolon": 1,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 3
-      },
-      {
-       "name": "阮•梅",
-       "eidolon": 1,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
-     "std": 0,
-     "date": "2026-11-18 23:26",
-     "cycle": "0"
-    },
-    {
-     "group": "克拉拉",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "克拉拉",
-       "eidolon": 6,
-       "lightcone_id": 23002,
-       "lightcone": "无可取代的东西",
-       "superimposition": 2
-      },
-      {
-       "name": "花火",
-       "eidolon": 2,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 0,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
      "std": 9,
-     "date": "2026-11-05 07:00",
+     "date": "2026-12-14 11:56",
      "cycle": "0"
     },
     {
-     "group": "风堇",
-     "runs_in_group": 5,
-     "lineup": [
-      {
-       "name": "风堇",
-       "eidolon": 2,
-       "lightcone_id": 23042,
-       "lightcone": "愿虹光永驻天空",
-       "superimposition": 1
-      },
-      {
-       "name": "长夜月",
-       "eidolon": 1,
-       "lightcone_id": 21052,
-       "lightcone": "多流汗，少流泪",
-       "superimposition": 4
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 8,
-     "std": 0,
-     "date": "2026-11-07 04:27",
-     "cycle": "0"
-    },
-    {
-     "group": "乱破",
+     "group": "远坂凛",
      "runs_in_group": 1,
      "lineup": [
       {
-       "name": "乱破",
-       "eidolon": 1,
-       "lightcone_id": 23033,
-       "lightcone": "忍法帖•缭乱破魔",
+       "name": "远坂凛",
+       "eidolon": 2,
+       "lightcone_id": 23061,
+       "lightcone": "星火悄然闪耀",
        "superimposition": 1
       },
       {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
+       "name": "花火",
+       "eidolon": 3,
+       "lightcone_id": 23034,
+       "lightcone": "回到大地的飞行",
+       "superimposition": 1
+      },
+      {
+       "name": "符玄",
+       "eidolon": 3,
+       "lightcone_id": 23011,
+       "lightcone": "她已闭上双眼",
        "superimposition": 1
       },
       {
        "name": "赛飞儿",
-       "eidolon": 1,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-11-11 23:20",
-     "cycle": "0"
-    },
-    {
-     "group": "镜流",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "镜流",
-       "eidolon": 1,
-       "lightcone_id": 23014,
-       "lightcone": "此身为剑",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
        "eidolon": 2,
-       "lightcone_id": 23059,
-       "lightcone": "灼尽炼狱的新骸",
-       "superimposition": 1
-      },
-      {
-       "name": "银狼",
-       "eidolon": 1,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-12-07 14:57",
-     "cycle": "0"
-    },
-    {
-     "group": "雪衣",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "雪衣",
-       "eidolon": 6,
-       "lightcone_id": 21042,
-       "lightcone": "铭记于心的约定",
-       "superimposition": 4
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 4
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
+       "lightcone_id": 23043,
+       "lightcone": "谎言在风中飘扬",
        "superimposition": 1
       }
      ],
      "tag": "0轮次",
-     "ltd": 11,
+     "ltd": 18,
      "std": 0,
-     "date": "2026-11-08 19:33",
-     "cycle": "0"
-    },
-    {
-     "group": "青雀",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "青雀",
-       "eidolon": 6,
-       "lightcone_id": 21034,
-       "lightcone": "今日亦是和平的一日",
-       "superimposition": 5
-      },
-      {
-       "name": "花火",
-       "eidolon": 2,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 23059,
-       "lightcone": "灼尽炼狱的新骸",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 11,
-     "std": 0,
-     "date": "2026-11-27 04:10",
-     "cycle": "0"
-    },
-    {
-     "group": "素裳",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "素裳",
-       "eidolon": 6,
-       "lightcone_id": 23001,
-       "lightcone": "于夜色中",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 23059,
-       "lightcone": "灼尽炼狱的新骸",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "阮•梅",
-       "eidolon": 1,
-       "lightcone_id": 23019,
-       "lightcone": "镜中故我",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 12,
-     "std": 0,
-     "date": "2026-11-22 20:03",
-     "cycle": "0"
-    },
-    {
-     "group": "阿兰",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "阿兰",
-       "eidolon": 6,
-       "lightcone_id": 23062,
-       "lightcone": "所见即我",
-       "superimposition": 1
-      },
-      {
-       "name": "花火",
-       "eidolon": 6,
-       "lightcone_id": 23034,
-       "lightcone": "回到大地的飞行",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 4
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 16,
-     "std": 0,
-     "date": "2026-11-03 09:01",
-     "cycle": "0"
-    },
-    {
-     "group": "托帕&账账",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "托帕&账账",
-       "eidolon": 6,
-       "lightcone_id": 23016,
-       "lightcone": "烦恼着，幸福着",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "星期日",
-       "eidolon": 1,
-       "lightcone_id": 23034,
-       "lightcone": "回到大地的飞行",
-       "superimposition": 1
-      },
-      {
-       "name": "丹恒•腾荒",
-       "eidolon": 0,
-       "lightcone_id": 23024,
-       "lightcone": "行于流逝的岸",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 17,
-     "std": 0,
-     "date": "2026-12-07 02:30",
+     "date": "2026-12-14 10:36",
      "cycle": "0"
     }
    ]
   },
   {
    "mode": "混沌回忆",
-   "season": "4.7",
-   "stage": "金血忆灵",
+   "season": "4.8",
+   "stage": "帕姆王",
    "category": "0轮次",
-   "total_runs": 176,
+   "total_runs": 2,
    "records": [
     {
+     "group": "火花",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "火花",
+       "eidolon": 0,
+       "lightcone_id": 21065,
+       "lightcone": "今日好手气",
+       "superimposition": 5
+      },
+      {
+       "name": "星神★阿哈",
+       "eidolon": 2,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "爻光",
+       "eidolon": 1,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (欢愉)",
+       "eidolon": 6,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 6,
+     "std": 0,
+     "date": "2026-12-14 11:23",
+     "cycle": "0"
+    },
+    {
      "group": "银狼LV.999",
-     "runs_in_group": 24,
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "银狼LV.999",
+       "eidolon": 2,
+       "lightcone_id": 23057,
+       "lightcone": "欢迎来到银河城",
+       "superimposition": 1
+      },
+      {
+       "name": "爻光",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "星神★阿哈",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "真珠",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 7,
+     "std": 0,
+     "date": "2026-12-14 10:01",
+     "cycle": "0"
+    }
+   ]
+  },
+  {
+   "mode": "混沌回忆",
+   "season": "4.8",
+   "stage": "示死祸源",
+   "category": "0轮次",
+   "total_runs": 18,
+   "records": [
+    {
+     "group": "黄泉",
+     "runs_in_group": 4,
+     "lineup": [
+      {
+       "name": "黄泉",
+       "eidolon": 0,
+       "lightcone_id": 21044,
+       "lightcone": "无边曼舞",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 0,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (记忆)",
+       "eidolon": 6,
+       "lightcone_id": 22006,
+       "lightcone": "飞向粉色的明天",
+       "superimposition": 5
+      },
+      {
+       "name": "佩拉",
+       "eidolon": 6,
+       "lightcone_id": 21061,
+       "lightcone": "假日浴场大冒险",
+       "superimposition": 4
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 2,
+     "std": 0,
+     "date": "2026-12-14 11:20",
+     "cycle": "0"
+    },
+    {
+     "group": "不死途",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "不死途",
+       "eidolon": 0,
+       "lightcone_id": 24001,
+       "lightcone": "星海巡航",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 0,
+       "lightcone_id": 21044,
+       "lightcone": "无边曼舞",
+       "superimposition": 5
+      },
+      {
+       "name": "瓦尔特",
+       "eidolon": 6,
+       "lightcone_id": 21061,
+       "lightcone": "假日浴场大冒险",
+       "superimposition": 1
+      },
+      {
+       "name": "开拓者 (记忆)",
+       "eidolon": 6,
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 2,
+     "std": 7,
+     "date": "2026-12-14 05:28",
+     "cycle": "0"
+    },
+    {
+     "group": "绯英",
+     "runs_in_group": 2,
+     "lineup": [
+      {
+       "name": "绯英",
+       "eidolon": 0,
+       "lightcone_id": 22009,
+       "lightcone": "在世界尽头相会吧！",
+       "superimposition": 5
+      },
+      {
+       "name": "爻光",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "星神★阿哈",
+       "eidolon": 0,
+       "lightcone_id": 24006,
+       "lightcone": "欢愉满溢祝福",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (欢愉)",
+       "eidolon": 6,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 3,
+     "std": 0,
+     "date": "2026-12-14 04:54",
+     "cycle": "0"
+    },
+    {
+     "group": "银狼LV.999",
+     "runs_in_group": 2,
      "lineup": [
       {
        "name": "银狼LV.999",
@@ -2833,135 +688,25 @@
      "tag": "0轮次",
      "ltd": 3,
      "std": 0,
-     "date": "2026-11-02 09:17",
+     "date": "2026-12-14 07:55",
      "cycle": "0"
     },
     {
-     "group": "姬子•启行",
-     "runs_in_group": 18,
+     "group": "Archer",
+     "runs_in_group": 1,
      "lineup": [
       {
-       "name": "姬子•启行",
-       "eidolon": 2,
-       "lightcone_id": 21034,
-       "lightcone": "今日亦是和平的一日",
-       "superimposition": 5
-      },
-      {
-       "name": "停云",
-       "eidolon": 6,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "三月七 (巡猎)",
-       "eidolon": 6,
+       "name": "Archer",
+       "eidolon": 0,
        "lightcone_id": 24001,
        "lightcone": "星海巡航",
        "superimposition": 5
       },
       {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 0,
-     "date": "2026-11-03 14:54",
-     "cycle": "0"
-    },
-    {
-     "group": "绯英",
-     "runs_in_group": 18,
-     "lineup": [
-      {
-       "name": "绯英",
-       "eidolon": 1,
-       "lightcone_id": 21065,
-       "lightcone": "今日好手气",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
+       "name": "远坂凛",
        "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 24006,
-       "lightcone": "欢愉满溢祝福",
-       "superimposition": 5
-      },
-      {
-       "name": "停云",
-       "eidolon": 6,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 3,
-     "std": 0,
-     "date": "2026-11-04 05:10",
-     "cycle": "0"
-    },
-    {
-     "group": "砂金•戏浪",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "砂金•戏浪",
-       "eidolon": 2,
-       "lightcone_id": 21066,
-       "lightcone": "放个短假",
-       "superimposition": 5
-      },
-      {
-       "name": "银狼",
-       "eidolon": 0,
-       "lightcone_id": 21061,
-       "lightcone": "假日浴场大冒险",
-       "superimposition": 3
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      },
-      {
-       "name": "三月七 (巡猎)",
-       "eidolon": 6,
-       "lightcone_id": 21047,
-       "lightcone": "黑夜如影随行",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 4,
-     "std": 0,
-     "date": "2026-11-03 22:27",
-     "cycle": "0"
-    },
-    {
-     "group": "Archer",
-     "runs_in_group": 19,
-     "lineup": [
-      {
-       "name": "Archer",
-       "eidolon": 2,
-       "lightcone_id": 21010,
-       "lightcone": "论剑",
+       "lightcone_id": 24004,
+       "lightcone": "不息的演算",
        "superimposition": 5
       },
       {
@@ -2972,322 +717,42 @@
        "superimposition": 5
       },
       {
-       "name": "远坂凛",
-       "eidolon": 0,
-       "lightcone_id": 21045,
-       "lightcone": "谐乐静默之后",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-11-07 20:48",
-     "cycle": "0"
-    },
-    {
-     "group": "不死途",
-     "runs_in_group": 5,
-     "lineup": [
-      {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 21062,
-       "lightcone": "于那终点再见",
-       "superimposition": 5
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 22000,
-       "lightcone": "新手任务开始前",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 5,
-     "std": 0,
-     "date": "2026-11-16 23:09",
-     "cycle": "0"
-    },
-    {
-     "group": "长夜月",
-     "runs_in_group": 10,
-     "lineup": [
-      {
-       "name": "长夜月",
-       "eidolon": 2,
-       "lightcone_id": 23049,
-       "lightcone": "致长夜的星光",
-       "superimposition": 1
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
        "name": "瓦尔特",
        "eidolon": 4,
        "lightcone_id": 21015,
        "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
       }
      ],
      "tag": "0轮次",
-     "ltd": 5,
+     "ltd": 3,
      "std": 5,
-     "date": "2026-11-07 10:00",
+     "date": "2026-12-14 11:49",
      "cycle": "0"
     },
     {
-     "group": "那刻夏",
-     "runs_in_group": 10,
+     "group": "砂金•戏浪",
+     "runs_in_group": 1,
      "lineup": [
       {
-       "name": "那刻夏",
-       "eidolon": 0,
-       "lightcone_id": 22004,
-       "lightcone": "宇宙大生意",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 21050,
-       "lightcone": "胜利只在朝夕间",
-       "superimposition": 5
-      },
-      {
-       "name": "刻律德菈",
+       "name": "砂金•戏浪",
        "eidolon": 1,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-02 05:28",
-     "cycle": "0"
-    },
-    {
-     "group": "昔涟",
-     "runs_in_group": 5,
-     "lineup": [
-      {
-       "name": "昔涟",
-       "eidolon": 2,
-       "lightcone_id": 21052,
-       "lightcone": "多流汗，少流泪",
-       "superimposition": 4
-      },
-      {
-       "name": "长夜月",
-       "eidolon": 1,
-       "lightcone_id": 21057,
-       "lightcone": "花儿不会忘记",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-08 16:45",
-     "cycle": "0"
-    },
-    {
-     "group": "黄泉",
-     "runs_in_group": 9,
-     "lineup": [
-      {
-       "name": "黄泉",
-       "eidolon": 0,
-       "lightcone_id": 21044,
-       "lightcone": "无边曼舞",
-       "superimposition": 5
+       "lightcone_id": 21065,
+       "lightcone": "今日好手气",
+       "superimposition": 2
       },
       {
        "name": "千冶•刃",
-       "eidolon": 2,
+       "eidolon": 0,
        "lightcone_id": 22000,
        "lightcone": "新手任务开始前",
        "superimposition": 5
       },
       {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 24001,
-       "lightcone": "星海巡航",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-11 14:29",
-     "cycle": "0"
-    },
-    {
-     "group": "火花",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "火花",
-       "eidolon": 2,
-       "lightcone_id": 23053,
-       "lightcone": "花花世界迷人眼",
-       "superimposition": 1
-      },
-      {
        "name": "星神★阿哈",
        "eidolon": 0,
        "lightcone_id": 21064,
        "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 24006,
-       "lightcone": "欢愉满溢祝福",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-11 17:35",
-     "cycle": "0"
-    },
-    {
-     "group": "开拓者",
-     "runs_in_group": 2,
-     "lineup": [
-      {
-       "name": "开拓者 (欢愉)",
-       "eidolon": 6,
-       "lightcone_id": 21066,
-       "lightcone": "放个短假",
-       "superimposition": 2
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "爻光",
-       "eidolon": 1,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      },
-      {
-       "name": "星神★阿哈",
-       "eidolon": 0,
-       "lightcone_id": 21064,
-       "lightcone": "菇菇嘎嘎历险记",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 6,
-     "std": 0,
-     "date": "2026-11-28 17:57",
-     "cycle": "0"
-    },
-    {
-     "group": "白厄",
-     "runs_in_group": 15,
-     "lineup": [
-      {
-       "name": "白厄",
-       "eidolon": 2,
-       "lightcone_id": 23044,
-       "lightcone": "黎明恰如此燃烧",
-       "superimposition": 1
-      },
-      {
-       "name": "刻律德菈",
-       "eidolon": 1,
-       "lightcone_id": 21025,
-       "lightcone": "过往未来",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
        "superimposition": 5
       },
       {
@@ -3295,191 +760,60 @@
        "eidolon": 6,
        "lightcone_id": 20021,
        "lightcone": "焚影",
-       "superimposition": 5
+       "superimposition": 2
       }
      ],
      "tag": "0轮次",
-     "ltd": 7,
+     "ltd": 4,
      "std": 0,
-     "date": "2026-11-03 19:30",
+     "date": "2026-12-14 07:24",
      "cycle": "0"
     },
     {
-     "group": "丹恒•饮月",
-     "runs_in_group": 2,
+     "group": "Saber",
+     "runs_in_group": 1,
      "lineup": [
       {
-       "name": "丹恒•饮月",
-       "eidolon": 2,
+       "name": "Saber",
+       "eidolon": 0,
        "lightcone_id": 24000,
        "lightcone": "记一位星神的陨落",
        "superimposition": 5
       },
       {
-       "name": "花火",
-       "eidolon": 2,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (记忆)",
-       "eidolon": 6,
-       "lightcone_id": 22006,
-       "lightcone": "飞向粉色的明天",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 7,
-     "std": 0,
-     "date": "2026-11-29 22:59",
-     "cycle": "0"
-    },
-    {
-     "group": "飞霄",
-     "runs_in_group": 5,
-     "lineup": [
-      {
-       "name": "飞霄",
-       "eidolon": 2,
-       "lightcone_id": 21062,
-       "lightcone": "于那终点再见",
+       "name": "吉尔伽美什",
+       "eidolon": 1,
+       "lightcone_id": 21012,
+       "lightcone": "秘密誓心",
        "superimposition": 5
       },
       {
        "name": "千冶•刃",
-       "eidolon": 2,
+       "eidolon": 0,
        "lightcone_id": 22000,
        "lightcone": "新手任务开始前",
        "superimposition": 5
       },
       {
-       "name": "不死途",
-       "eidolon": 0,
-       "lightcone_id": 24001,
-       "lightcone": "星海巡航",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 8,
-     "std": 0,
-     "date": "2026-11-09 16:35",
-     "cycle": "0"
-    },
-    {
-     "group": "大黑塔",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "大黑塔",
-       "eidolon": 2,
-       "lightcone_id": 21034,
-       "lightcone": "今日亦是和平的一日",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "姬子•启行",
-       "eidolon": 0,
-       "lightcone_id": 21020,
-       "lightcone": "天才们的休憩",
-       "superimposition": 5
-      },
-      {
        "name": "瓦尔特",
-       "eidolon": 4,
+       "eidolon": 5,
        "lightcone_id": 21015,
        "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
-     "ltd": 8,
-     "std": 5,
-     "date": "2026-12-12 20:16",
-     "cycle": "0"
-    },
-    {
-     "group": "流萤",
-     "runs_in_group": 4,
-     "lineup": [
-      {
-       "name": "流萤",
-       "eidolon": 2,
-       "lightcone_id": 23025,
-       "lightcone": "梦应归于何处",
-       "superimposition": 1
-      },
-      {
-       "name": "大丽花",
-       "eidolon": 2,
-       "lightcone_id": 23050,
-       "lightcone": "勿忘她的火焰",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 0,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
-      },
-      {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21056,
-       "lightcone": "追逐风的时候",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-11-04 11:17",
+     "ltd": 4,
+     "std": 6,
+     "date": "2026-12-14 07:34",
      "cycle": "0"
     },
     {
      "group": "DoT",
-     "runs_in_group": 2,
+     "runs_in_group": 1,
      "lineup": [
       {
        "name": "海瑟音",
-       "eidolon": 1,
-       "lightcone_id": 21008,
-       "lightcone": "猎物的视线",
-       "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "黑天鹅",
        "eidolon": 1,
        "lightcone_id": 21008,
        "lightcone": "猎物的视线",
@@ -3491,77 +825,91 @@
        "lightcone_id": 22000,
        "lightcone": "新手任务开始前",
        "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 9,
-     "std": 0,
-     "date": "2026-11-21 18:26",
-     "cycle": "0"
-    },
-    {
-     "group": "遐蝶",
-     "runs_in_group": 6,
-     "lineup": [
-      {
-       "name": "遐蝶",
-       "eidolon": 2,
-       "lightcone_id": 23040,
-       "lightcone": "让告别，更美一些",
-       "superimposition": 1
-      },
-      {
-       "name": "长夜月",
-       "eidolon": 1,
-       "lightcone_id": 21057,
-       "lightcone": "花儿不会忘记",
-       "superimposition": 5
-      },
-      {
-       "name": "风堇",
-       "eidolon": 1,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "昔涟",
-       "eidolon": 0,
-       "lightcone_id": 23042,
-       "lightcone": "愿虹光永驻天空",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 10,
-     "std": 0,
-     "date": "2026-11-05 00:07",
-     "cycle": "0"
-    },
-    {
-     "group": "Saber",
-     "runs_in_group": 3,
-     "lineup": [
-      {
-       "name": "Saber",
-       "eidolon": 6,
-       "lightcone_id": 23045,
-       "lightcone": "没有回报的加冕",
-       "superimposition": 1
-      },
-      {
-       "name": "吉尔伽美什",
-       "eidolon": 0,
-       "lightcone_id": 21058,
-       "lightcone": "一行往日的血",
-       "superimposition": 1
       },
       {
        "name": "知更鸟•晴歌",
        "eidolon": 0,
-       "lightcone_id": 23013,
-       "lightcone": "时节不居",
-       "superimposition": 2
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 0,
+       "lightcone_id": 21001,
+       "lightcone": "晚安与睡颜",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 5,
+     "std": 0,
+     "date": "2026-12-14 06:28",
+     "cycle": "0"
+    },
+    {
+     "group": "飞霄",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "飞霄",
+       "eidolon": 0,
+       "lightcone_id": 24001,
+       "lightcone": "星海巡航",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 2,
+       "lightcone_id": 22000,
+       "lightcone": "新手任务开始前",
+       "superimposition": 5
+      },
+      {
+       "name": "不死途",
+       "eidolon": 0,
+       "lightcone_id": 21003,
+       "lightcone": "唯有沉默",
+       "superimposition": 5
+      },
+      {
+       "name": "貊泽",
+       "eidolon": 6,
+       "lightcone_id": 21010,
+       "lightcone": "论剑",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 5,
+     "std": 0,
+     "date": "2026-12-14 07:58",
+     "cycle": "0"
+    },
+    {
+     "group": "长夜月",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "长夜月",
+       "eidolon": 2,
+       "lightcone_id": 21057,
+       "lightcone": "花儿不会忘记",
+       "superimposition": 4
+      },
+      {
+       "name": "昔涟",
+       "eidolon": 0,
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 0,
+       "lightcone_id": 21051,
+       "lightcone": "天才们的问候",
+       "superimposition": 5
       },
       {
        "name": "开拓者 (记忆)",
@@ -3572,31 +920,24 @@
       }
      ],
      "tag": "0轮次",
-     "ltd": 10,
-     "std": 2,
-     "date": "2026-11-03 14:52",
+     "ltd": 5,
+     "std": 0,
+     "date": "2026-12-14 10:09",
      "cycle": "0"
     },
     {
-     "group": "远坂凛",
+     "group": "姬子•启行",
      "runs_in_group": 1,
      "lineup": [
       {
-       "name": "远坂凛",
+       "name": "姬子•启行",
        "eidolon": 2,
-       "lightcone_id": 23061,
-       "lightcone": "星火悄然闪耀",
-       "superimposition": 1
+       "lightcone_id": 23000,
+       "lightcone": "银河铁道之夜",
+       "superimposition": 2
       },
       {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
-      },
-      {
-       "name": "刻律德菈",
+       "name": "缇宝",
        "eidolon": 1,
        "lightcone_id": 21018,
        "lightcone": "舞！舞！舞！",
@@ -3604,211 +945,62 @@
       },
       {
        "name": "花火",
-       "eidolon": 1,
-       "lightcone_id": 23003,
-       "lightcone": "但战斗还未结束",
+       "eidolon": 0,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
        "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 11,
-     "std": 5,
-     "date": "2026-11-23 16:27",
-     "cycle": "0"
-    },
-    {
-     "group": "阿格莱雅",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "阿格莱雅",
-       "eidolon": 2,
-       "lightcone_id": 23036,
-       "lightcone": "将光阴织成黄金",
-       "superimposition": 1
       },
       {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟",
-       "eidolon": 2,
-       "lightcone_id": 23026,
-       "lightcone": "夜色流光溢彩",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 1,
+       "name": "瓦尔特",
+       "eidolon": 4,
        "lightcone_id": 21015,
        "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       }
      ],
      "tag": "0轮次",
-     "ltd": 14,
-     "std": 0,
-     "date": "2026-11-10 08:54",
-     "cycle": "0"
-    },
-    {
-     "group": "云璃",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "云璃",
-       "eidolon": 3,
-       "lightcone_id": 23030,
-       "lightcone": "落日时起舞",
-       "superimposition": 1
-      },
-      {
-       "name": "千冶•刃",
-       "eidolon": 2,
-       "lightcone_id": 23043,
-       "lightcone": "谎言在风中飘扬",
-       "superimposition": 1
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 2,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
-      },
-      {
-       "name": "不死途",
-       "eidolon": 1,
-       "lightcone_id": 23016,
-       "lightcone": "烦恼着，幸福着",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 16,
-     "std": 0,
-     "date": "2026-11-03 01:51",
+     "ltd": 6,
+     "std": 7,
+     "date": "2026-12-14 07:20",
      "cycle": "0"
     },
     {
      "group": "波提欧",
-     "runs_in_group": 3,
+     "runs_in_group": 2,
      "lineup": [
       {
        "name": "波提欧",
-       "eidolon": 2,
+       "eidolon": 0,
        "lightcone_id": 21047,
        "lightcone": "黑夜如影随行",
-       "superimposition": 3
-      },
-      {
-       "name": "忘归人",
-       "eidolon": 6,
-       "lightcone_id": 21015,
-       "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       },
       {
        "name": "大丽花",
-       "eidolon": 6,
+       "eidolon": 2,
        "lightcone_id": 23050,
        "lightcone": "勿忘她的火焰",
        "superimposition": 1
       },
       {
-       "name": "开拓者 (同谐)",
-       "eidolon": 6,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 5
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 18,
-     "std": 0,
-     "date": "2026-11-06 18:25",
-     "cycle": "0"
-    },
-    {
-     "group": "赛飞儿",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "赛飞儿",
-       "eidolon": 6,
-       "lightcone_id": 23043,
-       "lightcone": "谎言在风中飘扬",
-       "superimposition": 3
-      },
-      {
-       "name": "花火",
-       "eidolon": 2,
-       "lightcone_id": 21018,
-       "lightcone": "舞！舞！舞！",
-       "superimposition": 4
-      },
-      {
        "name": "千冶•刃",
-       "eidolon": 2,
+       "eidolon": 1,
        "lightcone_id": 21015,
        "lightcone": "决心如汗珠般闪耀",
        "superimposition": 5
       },
       {
-       "name": "缇宝",
-       "eidolon": 1,
-       "lightcone_id": 23038,
-       "lightcone": "如果时间是一朵花",
-       "superimposition": 1
-      }
-     ],
-     "tag": "0轮次",
-     "ltd": 19,
-     "std": 0,
-     "date": "2026-11-04 15:11",
-     "cycle": "0"
-    },
-    {
-     "group": "千冶•刃",
-     "runs_in_group": 1,
-     "lineup": [
-      {
-       "name": "千冶•刃",
+       "name": "开拓者 (同谐)",
        "eidolon": 6,
-       "lightcone_id": 23059,
-       "lightcone": "灼尽炼狱的新骸",
-       "superimposition": 1
-      },
-      {
-       "name": "风堇",
-       "eidolon": 6,
-       "lightcone_id": 23042,
-       "lightcone": "愿虹光永驻天空",
-       "superimposition": 1
-      },
-      {
-       "name": "刃",
-       "eidolon": 2,
-       "lightcone_id": 23009,
-       "lightcone": "到不了的彼岸",
+       "lightcone_id": 21056,
+       "lightcone": "追逐风的时候",
        "superimposition": 5
-      },
-      {
-       "name": "知更鸟•晴歌",
-       "eidolon": 1,
-       "lightcone_id": 23063,
-       "lightcone": "你将起身歌唱",
-       "superimposition": 1
       }
      ],
      "tag": "0轮次",
-     "ltd": 27,
+     "ltd": 7,
      "std": 0,
-     "date": "2026-11-05 01:04",
+     "date": "2026-12-14 08:28",
      "cycle": "0"
     }
    ]
@@ -3818,7 +1010,7 @@
    "season": "4.7",
    "stage": "可可利亚",
    "category": "满星",
-   "total_runs": 13,
+   "total_runs": 14,
    "records": [
     {
      "group": "昔涟",
@@ -4170,6 +1362,45 @@
      "std": 2,
      "date": "2026-12-01 21:23",
      "cycle": "1"
+    },
+    {
+     "group": "景元",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "景元",
+       "eidolon": 4,
+       "lightcone_id": 23060,
+       "lightcone": "当一颗星照亮夜空",
+       "superimposition": 1
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 2,
+       "lightcone_id": 23059,
+       "lightcone": "灼尽炼狱的新骸",
+       "superimposition": 1
+      },
+      {
+       "name": "缇宝",
+       "eidolon": 1,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 0,
+       "lightcone_id": 23052,
+       "lightcone": "爱如此刻永恒",
+       "superimposition": 1
+      }
+     ],
+     "tag": "满星",
+     "ltd": 14,
+     "std": 0,
+     "date": "2026-12-11 23:56",
+     "cycle": "1"
     }
    ]
   },
@@ -4178,7 +1409,7 @@
    "season": "4.7",
    "stage": "孽愿莲",
    "category": "满星",
-   "total_runs": 13,
+   "total_runs": 15,
    "records": [
     {
      "group": "火花",
@@ -4337,6 +1568,45 @@
      "cycle": "3"
     },
     {
+     "group": "白厄",
+     "runs_in_group": 2,
+     "lineup": [
+      {
+       "name": "白厄",
+       "eidolon": 2,
+       "lightcone_id": 23044,
+       "lightcone": "黎明恰如此燃烧",
+       "superimposition": 1
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 0,
+       "lightcone_id": 21054,
+       "lightcone": "故事的下一页",
+       "superimposition": 5
+      },
+      {
+       "name": "昔涟",
+       "eidolon": 0,
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (记忆)",
+       "eidolon": 6,
+       "lightcone_id": 22006,
+       "lightcone": "飞向粉色的明天",
+       "superimposition": 5
+      }
+     ],
+     "tag": "满星",
+     "ltd": 6,
+     "std": 0,
+     "date": "2026-12-12 21:56",
+     "cycle": "3"
+    },
+    {
      "group": "遐蝶",
      "runs_in_group": 1,
      "lineup": [
@@ -4401,43 +1671,43 @@
      "cycle": "1"
     },
     {
-     "group": "白厄",
+     "group": "景元",
      "runs_in_group": 1,
      "lineup": [
       {
-       "name": "白厄",
-       "eidolon": 3,
-       "lightcone_id": 23044,
-       "lightcone": "黎明恰如此燃烧",
+       "name": "景元",
+       "eidolon": 4,
+       "lightcone_id": 23060,
+       "lightcone": "当一颗星照亮夜空",
        "superimposition": 1
       },
       {
-       "name": "昔涟",
+       "name": "千冶•刃",
        "eidolon": 2,
-       "lightcone_id": 24005,
-       "lightcone": "记忆永不落幕",
-       "superimposition": 5
+       "lightcone_id": 23059,
+       "lightcone": "灼尽炼狱的新骸",
+       "superimposition": 1
       },
       {
-       "name": "刻律德菈",
-       "eidolon": 2,
-       "lightcone_id": 23003,
-       "lightcone": "但战斗还未结束",
-       "superimposition": 2
+       "name": "缇宝",
+       "eidolon": 1,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
       },
       {
        "name": "知更鸟•晴歌",
        "eidolon": 0,
-       "lightcone_id": 21054,
-       "lightcone": "故事的下一页",
-       "superimposition": 5
+       "lightcone_id": 23052,
+       "lightcone": "爱如此刻永恒",
+       "superimposition": 1
       }
      ],
      "tag": "满星",
-     "ltd": 12,
-     "std": 2,
-     "date": "2026-12-01 21:31",
-     "cycle": "1"
+     "ltd": 14,
+     "std": 0,
+     "date": "2026-12-12 00:13",
+     "cycle": "2"
     },
     {
      "group": "长夜月",
@@ -4485,7 +1755,7 @@
    "season": "4.7",
    "stage": "杰帕德",
    "category": "满星",
-   "total_runs": 14,
+   "total_runs": 16,
    "records": [
     {
      "group": "黄泉",
@@ -4762,7 +2032,7 @@
     },
     {
      "group": "景元",
-     "runs_in_group": 1,
+     "runs_in_group": 2,
      "lineup": [
       {
        "name": "景元",
@@ -4837,6 +2107,45 @@
      "std": 0,
      "date": "2026-11-30 23:24",
      "cycle": "3"
+    },
+    {
+     "group": "丹恒•饮月",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "丹恒•饮月",
+       "eidolon": 0,
+       "lightcone_id": 24000,
+       "lightcone": "记一位星神的陨落",
+       "superimposition": 5
+      },
+      {
+       "name": "火花",
+       "eidolon": 2,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "花火",
+       "eidolon": 1,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
+      },
+      {
+       "name": "缇宝",
+       "eidolon": 1,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
+      }
+     ],
+     "tag": "满星",
+     "ltd": 9,
+     "std": 0,
+     "date": "2026-12-12 13:58",
+     "cycle": "1"
     },
     {
      "group": "阿格莱雅",
@@ -5925,11 +3234,11 @@
    "season": "4.7",
    "stage": "[K1] 亚婆离",
    "category": "通关",
-   "total_runs": 98,
+   "total_runs": 101,
    "records": [
     {
      "group": "银狼LV.999",
-     "runs_in_group": 28,
+     "runs_in_group": 29,
      "lineup": [
       {
        "name": "银狼LV.999",
@@ -6241,7 +3550,7 @@
     },
     {
      "group": "遐蝶",
-     "runs_in_group": 5,
+     "runs_in_group": 6,
      "lineup": [
       {
        "name": "遐蝶",
@@ -6589,6 +3898,45 @@
      "std": 0,
      "date": "2026-12-09 05:04",
      "cycle": "0"
+    },
+    {
+     "group": "景元",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "景元",
+       "eidolon": 5,
+       "lightcone_id": 23060,
+       "lightcone": "当一颗星照亮夜空",
+       "superimposition": 1
+      },
+      {
+       "name": "星期日",
+       "eidolon": 2,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 2,
+       "lightcone_id": 23059,
+       "lightcone": "灼尽炼狱的新骸",
+       "superimposition": 1
+      },
+      {
+       "name": "丹恒•腾荒",
+       "eidolon": 2,
+       "lightcone_id": 23051,
+       "lightcone": "纵然山河万程",
+       "superimposition": 1
+      }
+     ],
+     "tag": "通关",
+     "ltd": 18,
+     "std": 0,
+     "date": "2026-12-13 14:41",
+     "cycle": "2"
     }
    ]
   },
@@ -6597,7 +3945,7 @@
    "season": "4.7",
    "stage": "[K2] 始作画者，无量塔绘世",
    "category": "通关",
-   "total_runs": 150,
+   "total_runs": 157,
    "records": [
     {
      "group": "砂金•戏浪",
@@ -6718,7 +4066,7 @@
     },
     {
      "group": "黄泉",
-     "runs_in_group": 21,
+     "runs_in_group": 24,
      "lineup": [
       {
        "name": "黄泉",
@@ -6913,7 +4261,7 @@
     },
     {
      "group": "姬子•启行",
-     "runs_in_group": 9,
+     "runs_in_group": 11,
      "lineup": [
       {
        "name": "姬子•启行",
@@ -6991,7 +4339,7 @@
     },
     {
      "group": "阿格莱雅",
-     "runs_in_group": 5,
+     "runs_in_group": 6,
      "lineup": [
       {
        "name": "阿格莱雅",
@@ -7147,7 +4495,7 @@
     },
     {
      "group": "景元",
-     "runs_in_group": 3,
+     "runs_in_group": 4,
      "lineup": [
       {
        "name": "景元",
@@ -7659,11 +5007,11 @@
    "season": "4.7",
    "stage": "[K3] 心蕉如火的猴把戏",
    "category": "通关",
-   "total_runs": 155,
+   "total_runs": 157,
    "records": [
     {
      "group": "黄泉",
-     "runs_in_group": 32,
+     "runs_in_group": 33,
      "lineup": [
       {
        "name": "黄泉",
@@ -8637,6 +5985,45 @@
      "cycle": "0"
     },
     {
+     "group": "云璃",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "云璃",
+       "eidolon": 1,
+       "lightcone_id": 23030,
+       "lightcone": "落日时起舞",
+       "superimposition": 1
+      },
+      {
+       "name": "缇宝",
+       "eidolon": 1,
+       "lightcone_id": 21018,
+       "lightcone": "舞！舞！舞！",
+       "superimposition": 5
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 0,
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 0,
+       "lightcone_id": 23043,
+       "lightcone": "谎言在风中飘扬",
+       "superimposition": 1
+      }
+     ],
+     "tag": "通关",
+     "ltd": 8,
+     "std": 0,
+     "date": "2026-12-12 21:00",
+     "cycle": "0"
+    },
+    {
      "group": "风堇",
      "runs_in_group": 1,
      "lineup": [
@@ -8799,11 +6186,11 @@
    "season": "4.7",
    "stage": "归寂",
    "category": "0轮次",
-   "total_runs": 389,
+   "total_runs": 398,
    "records": [
     {
      "group": "银狼LV.999",
-     "runs_in_group": 109,
+     "runs_in_group": 115,
      "lineup": [
       {
        "name": "银狼LV.999",
@@ -8959,7 +6346,7 @@
     },
     {
      "group": "火花",
-     "runs_in_group": 21,
+     "runs_in_group": 22,
      "lineup": [
       {
        "name": "火花",
@@ -9115,7 +6502,7 @@
     },
     {
      "group": "不死途",
-     "runs_in_group": 11,
+     "runs_in_group": 12,
      "lineup": [
       {
        "name": "不死途",
@@ -9462,6 +6849,45 @@
      "ltd": 10,
      "std": 0,
      "date": "2026-11-24 12:54",
+     "cycle": "0"
+    },
+    {
+     "group": "爻光",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "爻光",
+       "eidolon": 6,
+       "lightcone_id": 23054,
+       "lightcone": "当她决定看见",
+       "superimposition": 1
+      },
+      {
+       "name": "星神★阿哈",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "真珠",
+       "eidolon": 0,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      },
+      {
+       "name": "开拓者 (欢愉)",
+       "eidolon": 6,
+       "lightcone_id": 21064,
+       "lightcone": "菇菇嘎嘎历险记",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 10,
+     "std": 0,
+     "date": "2026-12-09 15:59",
      "cycle": "0"
     },
     {
@@ -10134,11 +7560,11 @@
    "season": "4.7",
    "stage": "归寂 (绝望)",
    "category": "0轮次",
-   "total_runs": 267,
+   "total_runs": 271,
    "records": [
     {
      "group": "银狼LV.999",
-     "runs_in_group": 132,
+     "runs_in_group": 133,
      "lineup": [
       {
        "name": "银狼LV.999",
@@ -10216,7 +7642,7 @@
     },
     {
      "group": "火花",
-     "runs_in_group": 17,
+     "runs_in_group": 18,
      "lineup": [
       {
        "name": "火花",
@@ -10645,7 +8071,7 @@
     },
     {
      "group": "不死途",
-     "runs_in_group": 2,
+     "runs_in_group": 3,
      "lineup": [
       {
        "name": "不死途",
@@ -10762,7 +8188,7 @@
     },
     {
      "group": "白厄",
-     "runs_in_group": 7,
+     "runs_in_group": 8,
      "lineup": [
       {
        "name": "白厄",
@@ -10962,11 +8388,11 @@
    "season": "4.7",
    "stage": "归寂 (绝望)",
    "category": "通关",
-   "total_runs": 69,
+   "total_runs": 72,
    "records": [
     {
      "group": "银狼LV.999",
-     "runs_in_group": 18,
+     "runs_in_group": 19,
      "lineup": [
       {
        "name": "银狼LV.999",
@@ -11005,7 +8431,7 @@
     },
     {
      "group": "绯英",
-     "runs_in_group": 10,
+     "runs_in_group": 11,
      "lineup": [
       {
        "name": "绯英",
@@ -11239,7 +8665,7 @@
     },
     {
      "group": "昔涟",
-     "runs_in_group": 1,
+     "runs_in_group": 2,
      "lineup": [
       {
        "name": "昔涟",
