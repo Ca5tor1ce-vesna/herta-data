@@ -1,6 +1,6 @@
 {
  "source": "https://theherta.com/archive",
- "collected_at": "2026-12-18 13:04 UTC+8",
+ "collected_at": "2026-12-19 13:00 UTC+8",
  "selection_rule": "每个阵容组取限定五星最少的一条（同数取常驻更少、再取更早）",
  "targets": [
   {
@@ -8,7 +8,7 @@
    "season": "4.8",
    "stage": "尼卡多利",
    "category": "0轮次",
-   "total_runs": 119,
+   "total_runs": 123,
    "records": [
     {
      "group": "姬子•启行",
@@ -324,7 +324,7 @@
     },
     {
      "group": "大黑塔",
-     "runs_in_group": 9,
+     "runs_in_group": 10,
      "lineup": [
       {
        "name": "大黑塔",
@@ -714,7 +714,7 @@
     },
     {
      "group": "绯英",
-     "runs_in_group": 2,
+     "runs_in_group": 3,
      "lineup": [
       {
        "name": "绯英",
@@ -1061,6 +1061,84 @@
      "ltd": 11,
      "std": 0,
      "date": "2026-12-14 14:24",
+     "cycle": "0"
+    },
+    {
+     "group": "镜流",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "镜流",
+       "eidolon": 0,
+       "lightcone_id": 23009,
+       "lightcone": "到不了的彼岸",
+       "superimposition": 1
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 2,
+       "lightcone_id": 23063,
+       "lightcone": "你将起身歌唱",
+       "superimposition": 1
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 2,
+       "lightcone_id": 23059,
+       "lightcone": "灼尽炼狱的新骸",
+       "superimposition": 1
+      },
+      {
+       "name": "风堇",
+       "eidolon": 2,
+       "lightcone_id": 23042,
+       "lightcone": "愿虹光永驻天空",
+       "superimposition": 1
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 14,
+     "std": 0,
+     "date": "2026-12-15 02:44",
+     "cycle": "0"
+    },
+    {
+     "group": "缇宝",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "缇宝",
+       "eidolon": 6,
+       "lightcone_id": 23038,
+       "lightcone": "如果时间是一朵花",
+       "superimposition": 5
+      },
+      {
+       "name": "知更鸟•晴歌",
+       "eidolon": 1,
+       "lightcone_id": 24005,
+       "lightcone": "记忆永不落幕",
+       "superimposition": 5
+      },
+      {
+       "name": "瓦尔特",
+       "eidolon": 4,
+       "lightcone_id": 21015,
+       "lightcone": "决心如汗珠般闪耀",
+       "superimposition": 5
+      },
+      {
+       "name": "希露瓦",
+       "eidolon": 6,
+       "lightcone_id": 21013,
+       "lightcone": "别让世界静下来",
+       "superimposition": 5
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 14,
+     "std": 5,
+     "date": "2026-12-18 10:37",
      "cycle": "0"
     },
     {
@@ -1742,7 +1820,7 @@
    "season": "4.8",
    "stage": "示死祸源",
    "category": "0轮次",
-   "total_runs": 139,
+   "total_runs": 141,
    "records": [
     {
      "group": "姬子•启行",
@@ -2214,7 +2292,7 @@
     },
     {
      "group": "那刻夏",
-     "runs_in_group": 8,
+     "runs_in_group": 9,
      "lineup": [
       {
        "name": "那刻夏",
@@ -2717,6 +2795,45 @@
      "ltd": 12,
      "std": 0,
      "date": "2026-12-16 03:17",
+     "cycle": "0"
+    },
+    {
+     "group": "镜流",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "镜流",
+       "eidolon": 6,
+       "lightcone_id": 23014,
+       "lightcone": "此身为剑",
+       "superimposition": 1
+      },
+      {
+       "name": "千冶•刃",
+       "eidolon": 1,
+       "lightcone_id": 23059,
+       "lightcone": "灼尽炼狱的新骸",
+       "superimposition": 1
+      },
+      {
+       "name": "瓦尔特",
+       "eidolon": 4,
+       "lightcone_id": 23043,
+       "lightcone": "谎言在风中飘扬",
+       "superimposition": 1
+      },
+      {
+       "name": "开拓者 (记忆)",
+       "eidolon": 6,
+       "lightcone_id": 23052,
+       "lightcone": "爱如此刻永恒",
+       "superimposition": 1
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 13,
+     "std": 5,
+     "date": "2026-12-18 18:40",
      "cycle": "0"
     },
     {
@@ -9432,7 +9549,7 @@
    "season": "4.7",
    "stage": "归寂 (绝望)",
    "category": "0轮次",
-   "total_runs": 273,
+   "total_runs": 274,
    "records": [
     {
      "group": "银狼LV.999",
@@ -9940,6 +10057,45 @@
      "std": 0,
      "date": "2026-11-26 20:58",
      "av": 258
+    },
+    {
+     "group": "开拓者 (欢愉)",
+     "runs_in_group": 1,
+     "lineup": [
+      {
+       "name": "开拓者 (欢愉)",
+       "eidolon": 6,
+       "lightcone_id": 23058,
+       "lightcone": "邂逅于下一个花季",
+       "superimposition": 5
+      },
+      {
+       "name": "爻光",
+       "eidolon": 6,
+       "lightcone_id": 23054,
+       "lightcone": "当她决定看见",
+       "superimposition": 2
+      },
+      {
+       "name": "星神★阿哈",
+       "eidolon": 6,
+       "lightcone_id": 23065,
+       "lightcone": "当第一声「阿哈」响起",
+       "superimposition": 4
+      },
+      {
+       "name": "真珠",
+       "eidolon": 2,
+       "lightcone_id": 23055,
+       "lightcone": "献给明日的色彩",
+       "superimposition": 1
+      }
+     ],
+     "tag": "0轮次",
+     "ltd": 29,
+     "std": 0,
+     "date": "2026-12-17 21:06",
+     "av": 234
     },
     {
      "group": "不死途",
